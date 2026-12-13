@@ -1,0 +1,7 @@
+# Arduino / C++ build artifacts
+*.hex
+*.elf
+*.bin
+*.exe
+*.o
+/build/
