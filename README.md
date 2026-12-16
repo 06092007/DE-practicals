@@ -38,6 +38,7 @@ A structured collection of Digital Electronics and Interfacing (26AIE1003) lab e
 ## Repository Layout
 
 ```text
+Reference_image.png
 01_MPU-6050_Accelerometer_Gyroscope/
   ├── MPU-6050_Accelerometer_Gyroscope.cpp
   ├── MPU-6050_Accelerometer_Gyroscope.pdf
@@ -48,6 +49,10 @@ A structured collection of Digital Electronics and Interfacing (26AIE1003) lab e
   ├── ESP32_Onboard_LED_Blink.pdf
   └── README.md
 ```
+
+## Hardware Wiring Reference
+
+See [`Reference_image.png`](./Reference_image.png) for a combined breadboard/module connection diagram covering all 8 practicals (including `3.3V` safe power for OLED & MPU-6050 and external `5V` supply + common `GND` for SG90 servos).
 
 ## Quick Library & Flashing Notes
 
